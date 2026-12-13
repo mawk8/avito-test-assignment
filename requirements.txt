@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.2
+catboost==1.2.10
+scipy==1.13.1
+lightgbm==4.6.0
+torch>=2.2
+transformers>=4.40,<5
+sentencepiece
